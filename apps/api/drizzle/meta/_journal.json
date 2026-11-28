@@ -1,0 +1,349 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1795779800178,
+      "tag": "0000_late_spitfire",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1795780430356,
+      "tag": "0001_brown_aaron_stack",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1795780912524,
+      "tag": "0002_wealthy_randall",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1795781500000,
+      "tag": "0003_support_workforce",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1795782500000,
+      "tag": "0004_projects_finance_security",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1795783500000,
+      "tag": "0005_phase02_automation",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1795784500000,
+      "tag": "0006_governance_cms_people",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1795785500000,
+      "tag": "0007_documents_followups",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "7",
+      "when": 1795786500000,
+      "tag": "0008_reports",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "7",
+      "when": 1795787500000,
+      "tag": "0009_client_roles",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "7",
+      "when": 1795788500000,
+      "tag": "0010_task_timeline",
+      "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "7",
+      "when": 1795789500000,
+      "tag": "0011_people_support_contracts",
+      "breakpoints": true
+    },
+    {
+      "idx": 12,
+      "version": "7",
+      "when": 1795790500000,
+      "tag": "0012_project_budgets",
+      "breakpoints": true
+    },
+    {
+      "idx": 13,
+      "version": "7",
+      "when": 1795792500000,
+      "tag": "0013_seo_redirects_links",
+      "breakpoints": true
+    },
+    {
+      "idx": 14,
+      "version": "7",
+      "when": 1795795500000,
+      "tag": "0014_consultations",
+      "breakpoints": true
+    },
+    {
+      "idx": 15,
+      "version": "7",
+      "when": 1795796500000,
+      "tag": "0015_company_profile_proposals",
+      "breakpoints": true
+    },
+    {
+      "idx": 16,
+      "version": "7",
+      "when": 1795796501000,
+      "tag": "0016_web_vitals",
+      "breakpoints": true
+    },
+    {
+      "idx": 17,
+      "version": "7",
+      "when": 1795796502000,
+      "tag": "0017_audit_before_after",
+      "breakpoints": true
+    },
+    {
+      "version": "7",
+      "when": 1795823000000,
+      "tag": "0018_privacy_requests",
+      "breakpoints": true,
+      "idx": 18
+    },
+    {
+      "version": "7",
+      "when": 1795823001000,
+      "tag": "0019_communication",
+      "breakpoints": true,
+      "idx": 19
+    },
+    {
+      "version": "7",
+      "when": 1795823002000,
+      "tag": "0020_documents_retention",
+      "breakpoints": true,
+      "idx": 20
+    },
+    {
+      "idx": 21,
+      "version": "7",
+      "when": 1795797500000,
+      "tag": "0021_webhooks",
+      "breakpoints": true
+    },
+    {
+      "idx": 22,
+      "version": "7",
+      "when": 1795797500001,
+      "tag": "0022_project_archive",
+      "breakpoints": true
+    },
+    {
+      "idx": 23,
+      "version": "7",
+      "when": 1795798500000,
+      "tag": "0023_executive_search",
+      "breakpoints": true
+    },
+    {
+      "idx": 24,
+      "version": "7",
+      "when": 1795799500000,
+      "tag": "0024_integrations",
+      "breakpoints": true
+    },
+    {
+      "idx": 25,
+      "version": "7",
+      "when": 1795800500000,
+      "tag": "0025_integration_processing",
+      "breakpoints": true
+    },
+    {
+      "idx": 26,
+      "version": "7",
+      "when": 1795801500000,
+      "tag": "0026_tenancy",
+      "breakpoints": true
+    },
+    {
+      "idx": 27,
+      "version": "7",
+      "when": 1795802500000,
+      "tag": "0027_meetings",
+      "breakpoints": true
+    },
+    {
+      "idx": 28,
+      "version": "7",
+      "when": 1795803500000,
+      "tag": "0028_content_tenant_key",
+      "breakpoints": true
+    },
+    {
+      "idx": 29,
+      "version": "7",
+      "when": 1795804500000,
+      "tag": "0029_workforce_tenant_keys",
+      "breakpoints": true
+    },
+    {
+      "idx": 30,
+      "version": "7",
+      "when": 1795805500000,
+      "tag": "0030_crm_contacts_tenant_key",
+      "breakpoints": true
+    },
+    {
+      "idx": 31,
+      "version": "7",
+      "when": 1795805500000,
+      "tag": "0030_tenant_domains",
+      "breakpoints": true
+    },
+    {
+      "idx": 32,
+      "version": "7",
+      "when": 1795806500000,
+      "tag": "0031_cms_documents",
+      "breakpoints": true
+    },
+    {
+      "idx": 33,
+      "version": "7",
+      "when": 1795807500000,
+      "tag": "0032_blog",
+      "breakpoints": true
+    },
+    {
+      "idx": 34,
+      "version": "7",
+      "when": 1795808500000,
+      "tag": "0033_content_suite",
+      "breakpoints": true
+    },
+    {
+      "idx": 35,
+      "version": "7",
+      "when": 1795809500000,
+      "tag": "0034_chat_and_drafts",
+      "breakpoints": true
+    },
+    {
+      "idx": 36,
+      "version": "7",
+      "when": 1795810500000,
+      "tag": "0035_lead_utm",
+      "breakpoints": true
+    },
+    {
+      "idx": 37,
+      "version": "7",
+      "when": 1795812500000,
+      "tag": "0036_lead_referral",
+      "breakpoints": true
+    },
+    {
+      "idx": 38,
+      "version": "7",
+      "when": 1795813500000,
+      "tag": "0037_mention_notifications",
+      "breakpoints": true
+    },
+    {
+      "idx": 39,
+      "version": "7",
+      "when": 1795814500000,
+      "tag": "0038_work_schedule",
+      "breakpoints": true
+    },
+    {
+      "idx": 40,
+      "version": "7",
+      "when": 1795815500000,
+      "tag": "0039_project_wip_limits",
+      "breakpoints": true
+    },
+    {
+      "idx": 41,
+      "version": "7",
+      "when": 1795816500000,
+      "tag": "0040_wip_blocked_moves",
+      "breakpoints": true
+    },
+    {
+      "idx": 42,
+      "version": "7",
+      "when": 1795817500000,
+      "tag": "0041_storage_quota",
+      "breakpoints": true
+    },
+    {
+      "idx": 43,
+      "version": "7",
+      "when": 1795818500000,
+      "tag": "0042_spend_nurture_schedules",
+      "breakpoints": true
+    },
+    {
+      "idx": 44,
+      "version": "7",
+      "when": 1795819500000,
+      "tag": "0043_attribution_subscriptions",
+      "breakpoints": true
+    },
+    {
+      "idx": 45,
+      "version": "7",
+      "when": 1795820500000,
+      "tag": "0044_renewal_reminders",
+      "breakpoints": true
+    },
+    {
+      "idx": 46,
+      "version": "7",
+      "when": 1795821500000,
+      "tag": "0045_messaging_tenant",
+      "breakpoints": true
+    },
+    {
+      "idx": 47,
+      "version": "7",
+      "when": 1795821501000,
+      "tag": "0046_keywords_visits_grants",
+      "breakpoints": true
+    },
+    {
+      "idx": 48,
+      "version": "7",
+      "when": 1795821502000,
+      "tag": "0047_signature_tax_settings",
+      "breakpoints": true
+    }
+  ]
+}

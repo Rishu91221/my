@@ -1,0 +1,1785 @@
+{
+  "generatedFrom": "apps/api/src/db/schema.ts",
+  "tables": {
+    "users": {
+      "symbol": "users",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "admin",
+          "files": 3
+        },
+        {
+          "module": "auth",
+          "files": 2
+        },
+        {
+          "module": "integrations",
+          "files": 2
+        },
+        {
+          "module": "services-catalogue",
+          "files": 2
+        },
+        {
+          "module": "ai",
+          "files": 1
+        },
+        {
+          "module": "messaging",
+          "files": 1
+        },
+        {
+          "module": "scope",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "backup_codes": {
+      "symbol": "backupCodes",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "auth",
+          "files": 2
+        },
+        {
+          "module": "admin",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "rate_limits": {
+      "symbol": "rateLimits",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "common",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "audit_events": {
+      "symbol": "auditEvents",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "common",
+          "files": 1
+        },
+        {
+          "module": "security",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "web_vitals": {
+      "symbol": "webVitals",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "telemetry",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "content_entries": {
+      "symbol": "contentEntries",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "admin",
+          "files": 1
+        },
+        {
+          "module": "cms",
+          "files": 1
+        },
+        {
+          "module": "content",
+          "files": 1
+        },
+        {
+          "module": "services-catalogue",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "leads": {
+      "symbol": "leads",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "leads",
+          "files": 4
+        },
+        {
+          "module": "marketing",
+          "files": 4
+        },
+        {
+          "module": "privacy",
+          "files": 3
+        },
+        {
+          "module": "ai",
+          "files": 2
+        },
+        {
+          "module": "crm",
+          "files": 2
+        },
+        {
+          "module": "crm-analytics",
+          "files": 2
+        },
+        {
+          "module": "search",
+          "files": 2
+        },
+        {
+          "module": "services-catalogue",
+          "files": 2
+        },
+        {
+          "module": "admin",
+          "files": 1
+        },
+        {
+          "module": "analytics",
+          "files": 1
+        },
+        {
+          "module": "app.module.ts",
+          "files": 1
+        },
+        {
+          "module": "chat",
+          "files": 1
+        },
+        {
+          "module": "common",
+          "files": 1
+        },
+        {
+          "module": "consultations",
+          "files": 1
+        },
+        {
+          "module": "enquiry-drafts",
+          "files": 1
+        },
+        {
+          "module": "feedback",
+          "files": 1
+        },
+        {
+          "module": "infra",
+          "files": 1
+        },
+        {
+          "module": "reports",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "sessions": {
+      "symbol": "sessions",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "auth",
+          "files": 2
+        },
+        {
+          "module": "integrations",
+          "files": 2
+        },
+        {
+          "module": "security",
+          "files": 2
+        },
+        {
+          "module": "services-catalogue",
+          "files": 2
+        },
+        {
+          "module": "admin",
+          "files": 1
+        },
+        {
+          "module": "chat",
+          "files": 1
+        },
+        {
+          "module": "portal",
+          "files": 1
+        },
+        {
+          "module": "workforce",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "companies": {
+      "symbol": "companies",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "crm",
+          "files": 2
+        },
+        {
+          "module": "search",
+          "files": 2
+        },
+        {
+          "module": "ai",
+          "files": 1
+        },
+        {
+          "module": "crm-analytics",
+          "files": 1
+        },
+        {
+          "module": "portal",
+          "files": 1
+        },
+        {
+          "module": "privacy",
+          "files": 1
+        },
+        {
+          "module": "sales",
+          "files": 1
+        },
+        {
+          "module": "services-catalogue",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "contacts": {
+      "symbol": "contacts",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "marketing",
+          "files": 3
+        },
+        {
+          "module": "portal",
+          "files": 3
+        },
+        {
+          "module": "crm",
+          "files": 2
+        },
+        {
+          "module": "integrations",
+          "files": 2
+        },
+        {
+          "module": "privacy",
+          "files": 2
+        },
+        {
+          "module": "sales",
+          "files": 2
+        },
+        {
+          "module": "search",
+          "files": 2
+        },
+        {
+          "module": "ai",
+          "files": 1
+        },
+        {
+          "module": "analytics",
+          "files": 1
+        },
+        {
+          "module": "crm-analytics",
+          "files": 1
+        },
+        {
+          "module": "finance",
+          "files": 1
+        },
+        {
+          "module": "maintenance",
+          "files": 1
+        },
+        {
+          "module": "projects",
+          "files": 1
+        },
+        {
+          "module": "subscriptions",
+          "files": 1
+        },
+        {
+          "module": "support",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "opportunities": {
+      "symbol": "opportunities",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "crm",
+          "files": 2
+        },
+        {
+          "module": "crm-analytics",
+          "files": 2
+        },
+        {
+          "module": "analytics",
+          "files": 1
+        },
+        {
+          "module": "privacy",
+          "files": 1
+        },
+        {
+          "module": "sales",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "activities": {
+      "symbol": "activities",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "crm",
+          "files": 2
+        },
+        {
+          "module": "integrations",
+          "files": 1
+        },
+        {
+          "module": "privacy",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "quotes": {
+      "symbol": "quotes",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "portal",
+          "files": 4
+        },
+        {
+          "module": "sales",
+          "files": 4
+        },
+        {
+          "module": "crm-analytics",
+          "files": 2
+        },
+        {
+          "module": "finance",
+          "files": 2
+        },
+        {
+          "module": "search",
+          "files": 2
+        },
+        {
+          "module": "ai",
+          "files": 1
+        },
+        {
+          "module": "marketing",
+          "files": 1
+        },
+        {
+          "module": "projects",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "quote_items": {
+      "symbol": "quoteItems",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "sales",
+          "files": 2
+        },
+        {
+          "module": "ai",
+          "files": 1
+        },
+        {
+          "module": "integrations",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "invoices": {
+      "symbol": "invoices",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "sales",
+          "files": 5
+        },
+        {
+          "module": "integrations",
+          "files": 3
+        },
+        {
+          "module": "portal",
+          "files": 3
+        },
+        {
+          "module": "analytics",
+          "files": 2
+        },
+        {
+          "module": "finance",
+          "files": 2
+        },
+        {
+          "module": "search",
+          "files": 2
+        },
+        {
+          "module": "services-catalogue",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "payments": {
+      "symbol": "payments",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "privacy",
+          "files": 2
+        },
+        {
+          "module": "sales",
+          "files": 2
+        },
+        {
+          "module": "services-catalogue",
+          "files": 2
+        },
+        {
+          "module": "analytics",
+          "files": 1
+        },
+        {
+          "module": "app.module.ts",
+          "files": 1
+        },
+        {
+          "module": "finance",
+          "files": 1
+        },
+        {
+          "module": "integrations",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "client_users": {
+      "symbol": "clientUsers",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "portal",
+          "files": 5
+        }
+      ],
+      "tenantColumn": true
+    },
+    "client_sessions": {
+      "symbol": "clientSessions",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "portal",
+          "files": 2
+        }
+      ],
+      "tenantColumn": true
+    },
+    "projects": {
+      "symbol": "projects",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "projects",
+          "files": 8
+        },
+        {
+          "module": "portal",
+          "files": 5
+        },
+        {
+          "module": "budgets",
+          "files": 2
+        },
+        {
+          "module": "integrations",
+          "files": 2
+        },
+        {
+          "module": "messaging",
+          "files": 2
+        },
+        {
+          "module": "project-ops",
+          "files": 2
+        },
+        {
+          "module": "search",
+          "files": 2
+        },
+        {
+          "module": "ai",
+          "files": 1
+        },
+        {
+          "module": "analytics",
+          "files": 1
+        },
+        {
+          "module": "app.module.ts",
+          "files": 1
+        },
+        {
+          "module": "executive",
+          "files": 1
+        },
+        {
+          "module": "finance",
+          "files": 1
+        },
+        {
+          "module": "maintenance",
+          "files": 1
+        },
+        {
+          "module": "services-catalogue",
+          "files": 1
+        },
+        {
+          "module": "workforce",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "milestones": {
+      "symbol": "milestones",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "portal",
+          "files": 3
+        },
+        {
+          "module": "projects",
+          "files": 3
+        },
+        {
+          "module": "project-ops",
+          "files": 2
+        },
+        {
+          "module": "services-catalogue",
+          "files": 2
+        },
+        {
+          "module": "ai",
+          "files": 1
+        },
+        {
+          "module": "analytics",
+          "files": 1
+        },
+        {
+          "module": "executive",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "deliverables": {
+      "symbol": "deliverables",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "services-catalogue",
+          "files": 4
+        },
+        {
+          "module": "portal",
+          "files": 3
+        },
+        {
+          "module": "projects",
+          "files": 3
+        }
+      ],
+      "tenantColumn": true
+    },
+    "project_messages": {
+      "symbol": "projectMessages",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "messaging",
+          "files": 1
+        },
+        {
+          "module": "portal",
+          "files": 1
+        },
+        {
+          "module": "projects",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "support_tickets": {
+      "symbol": "supportTickets",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "ai",
+          "files": 1
+        },
+        {
+          "module": "analytics",
+          "files": 1
+        },
+        {
+          "module": "executive",
+          "files": 1
+        },
+        {
+          "module": "feedback",
+          "files": 1
+        },
+        {
+          "module": "integrations",
+          "files": 1
+        },
+        {
+          "module": "privacy",
+          "files": 1
+        },
+        {
+          "module": "reports",
+          "files": 1
+        },
+        {
+          "module": "search",
+          "files": 1
+        },
+        {
+          "module": "support",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "ticket_notes": {
+      "symbol": "ticketNotes",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "integrations",
+          "files": 1
+        },
+        {
+          "module": "privacy",
+          "files": 1
+        },
+        {
+          "module": "support",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "kb_articles": {
+      "symbol": "kbArticles",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "ai",
+          "files": 1
+        },
+        {
+          "module": "support",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "departments": {
+      "symbol": "departments",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "workforce",
+          "files": 2
+        }
+      ],
+      "tenantColumn": true
+    },
+    "employees": {
+      "symbol": "employees",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "workforce",
+          "files": 4
+        }
+      ],
+      "tenantColumn": true
+    },
+    "leave_requests": {
+      "symbol": "leaveRequests",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "workforce",
+          "files": 2
+        }
+      ],
+      "tenantColumn": true
+    },
+    "work_schedules": {
+      "symbol": "workSchedules",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "workforce",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "time_entries": {
+      "symbol": "timeEntries",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "analytics",
+          "files": 1
+        },
+        {
+          "module": "project-ops",
+          "files": 1
+        },
+        {
+          "module": "workforce",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "announcements": {
+      "symbol": "announcements",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "workforce",
+          "files": 2
+        }
+      ],
+      "tenantColumn": true
+    },
+    "project_tasks": {
+      "symbol": "projectTasks",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "portal",
+          "files": 2
+        },
+        {
+          "module": "ai",
+          "files": 1
+        },
+        {
+          "module": "outbox",
+          "files": 1
+        },
+        {
+          "module": "project-ops",
+          "files": 1
+        },
+        {
+          "module": "projects",
+          "files": 1
+        },
+        {
+          "module": "workforce",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "project_wip_limits": {
+      "symbol": "projectWipLimits",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "project-ops",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "storage_quotas": {
+      "symbol": "storageQuotas",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "documents",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "channel_performance": {
+      "symbol": "channelPerformance",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "marketing",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "nurture_sequences": {
+      "symbol": "nurtureSequences",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "marketing",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "nurture_steps": {
+      "symbol": "nurtureSteps",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "marketing",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "nurture_enrollments": {
+      "symbol": "nurtureEnrollments",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "marketing",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "subscriptions": {
+      "symbol": "subscriptions",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "subscriptions",
+          "files": 3
+        },
+        {
+          "module": "worker",
+          "files": 2
+        },
+        {
+          "module": "app.module.ts",
+          "files": 1
+        },
+        {
+          "module": "sales",
+          "files": 1
+        },
+        {
+          "module": "services-catalogue",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "project_wip_blocks": {
+      "symbol": "projectWipBlocks",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "ai",
+          "files": 1
+        },
+        {
+          "module": "project-ops",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "task_dependencies": {
+      "symbol": "taskDependencies",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "project-ops",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "expenses": {
+      "symbol": "expenses",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "finance",
+          "files": 3
+        },
+        {
+          "module": "budgets",
+          "files": 2
+        }
+      ],
+      "tenantColumn": true
+    },
+    "project_budgets": {
+      "symbol": "projectBudgets",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "budgets",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "lifecycle_records": {
+      "symbol": "lifecycleRecords",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "lifecycle",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "workflows": {
+      "symbol": "workflows",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "workflows",
+          "files": 3
+        },
+        {
+          "module": "projects",
+          "files": 2
+        },
+        {
+          "module": "sales",
+          "files": 2
+        },
+        {
+          "module": "services-catalogue",
+          "files": 2
+        },
+        {
+          "module": "support",
+          "files": 2
+        },
+        {
+          "module": "worker",
+          "files": 2
+        },
+        {
+          "module": "app.module.ts",
+          "files": 1
+        },
+        {
+          "module": "blog",
+          "files": 1
+        },
+        {
+          "module": "common",
+          "files": 1
+        },
+        {
+          "module": "marketing",
+          "files": 1
+        },
+        {
+          "module": "outbox",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "workflow_runs": {
+      "symbol": "workflowRuns",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "workflows",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "notifications": {
+      "symbol": "notifications",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "portal",
+          "files": 4
+        },
+        {
+          "module": "followups",
+          "files": 1
+        },
+        {
+          "module": "messaging",
+          "files": 1
+        },
+        {
+          "module": "projects",
+          "files": 1
+        },
+        {
+          "module": "services-catalogue",
+          "files": 1
+        },
+        {
+          "module": "support",
+          "files": 1
+        },
+        {
+          "module": "workflows",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "outbox": {
+      "symbol": "outbox",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "outbox",
+          "files": 2
+        },
+        {
+          "module": "worker",
+          "files": 2
+        },
+        {
+          "module": "app.module.ts",
+          "files": 1
+        },
+        {
+          "module": "enquiry-drafts",
+          "files": 1
+        },
+        {
+          "module": "executive",
+          "files": 1
+        },
+        {
+          "module": "integrations",
+          "files": 1
+        },
+        {
+          "module": "marketing",
+          "files": 1
+        },
+        {
+          "module": "subscriptions",
+          "files": 1
+        },
+        {
+          "module": "workflows",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "webhook_endpoints": {
+      "symbol": "webhookEndpoints",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "webhooks",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "webhook_deliveries": {
+      "symbol": "webhookDeliveries",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "executive",
+          "files": 1
+        },
+        {
+          "module": "webhooks",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "strategic_objectives": {
+      "symbol": "strategicObjectives",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "executive",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "dashboard_layouts": {
+      "symbol": "dashboardLayouts",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "executive",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "integration_events": {
+      "symbol": "integrationEvents",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "integrations",
+          "files": 3
+        }
+      ],
+      "tenantColumn": true
+    },
+    "oauth_states": {
+      "symbol": "oauthStates",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "integrations",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "oauth_connections": {
+      "symbol": "oauthConnections",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "integrations",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "campaigns": {
+      "symbol": "campaigns",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "marketing",
+          "files": 2
+        },
+        {
+          "module": "services-catalogue",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "consents": {
+      "symbol": "consents",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "marketing",
+          "files": 4
+        },
+        {
+          "module": "integrations",
+          "files": 1
+        },
+        {
+          "module": "outbox",
+          "files": 1
+        },
+        {
+          "module": "privacy",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "ai_requests": {
+      "symbol": "aiRequests",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "ai",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "content_revisions": {
+      "symbol": "contentRevisions",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "cms",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "project_risks": {
+      "symbol": "projectRisks",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "projects",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "change_requests": {
+      "symbol": "changeRequests",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "projects",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "offboarding_items": {
+      "symbol": "offboardingItems",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "workforce",
+          "files": 2
+        }
+      ],
+      "tenantColumn": true
+    },
+    "attendance_punches": {
+      "symbol": "attendancePunches",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "workforce",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "documents": {
+      "symbol": "documents",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "documents",
+          "files": 7
+        },
+        {
+          "module": "cms",
+          "files": 4
+        },
+        {
+          "module": "sales",
+          "files": 3
+        },
+        {
+          "module": "uploads",
+          "files": 2
+        },
+        {
+          "module": "app.module.ts",
+          "files": 1
+        },
+        {
+          "module": "common",
+          "files": 1
+        },
+        {
+          "module": "pdf",
+          "files": 1
+        },
+        {
+          "module": "services-catalogue",
+          "files": 1
+        },
+        {
+          "module": "worker",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "document_versions": {
+      "symbol": "documentVersions",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "documents",
+          "files": 2
+        }
+      ],
+      "tenantColumn": true
+    },
+    "follow_ups": {
+      "symbol": "followUps",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "followups",
+          "files": 2
+        },
+        {
+          "module": "privacy",
+          "files": 1
+        },
+        {
+          "module": "worker",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "analytics_reports": {
+      "symbol": "analyticsReports",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "reports",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "performance_reviews": {
+      "symbol": "performanceReviews",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "workforce",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "maintenance_contracts": {
+      "symbol": "maintenanceContracts",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "maintenance",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "redirects": {
+      "symbol": "redirects",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "seo",
+          "files": 4
+        },
+        {
+          "module": "messaging",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "link_checks": {
+      "symbol": "linkChecks",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "seo",
+          "files": 2
+        }
+      ],
+      "tenantColumn": true
+    },
+    "consultations": {
+      "symbol": "consultations",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "consultations",
+          "files": 3
+        },
+        {
+          "module": "app.module.ts",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "proposal_templates": {
+      "symbol": "proposalTemplates",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "proposals",
+          "files": 1
+        },
+        {
+          "module": "sales",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "privacy_requests": {
+      "symbol": "privacyRequests",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "privacy",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "meetings": {
+      "symbol": "meetings",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "messaging",
+          "files": 4
+        },
+        {
+          "module": "meetings",
+          "files": 3
+        },
+        {
+          "module": "portal",
+          "files": 2
+        },
+        {
+          "module": "worker",
+          "files": 2
+        },
+        {
+          "module": "app.module.ts",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "direct_messages": {
+      "symbol": "directMessages",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "messaging",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "channels": {
+      "symbol": "channels",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "messaging",
+          "files": 4
+        },
+        {
+          "module": "services-catalogue",
+          "files": 2
+        }
+      ],
+      "tenantColumn": true
+    },
+    "channel_members": {
+      "symbol": "channelMembers",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "messaging",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "channel_messages": {
+      "symbol": "channelMessages",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "messaging",
+          "files": 2
+        }
+      ],
+      "tenantColumn": true
+    },
+    "internal_meetings": {
+      "symbol": "internalMeetings",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "messaging",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "meeting_attendees": {
+      "symbol": "meetingAttendees",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "messaging",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "notification_preferences": {
+      "symbol": "notificationPreferences",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "messaging",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "tenant_domains": {
+      "symbol": "tenantDomains",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "common",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "cms_documents": {
+      "symbol": "cmsDocuments",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "cms",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "cms_document_revisions": {
+      "symbol": "cmsDocumentRevisions",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "cms",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "cms_document_live": {
+      "symbol": "cmsDocumentLive",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "cms",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "blog_authors": {
+      "symbol": "blogAuthors",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "blog",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "blog_categories": {
+      "symbol": "blogCategories",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "blog",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "blog_articles": {
+      "symbol": "blogArticles",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "blog",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "media_assets": {
+      "symbol": "mediaAssets",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "media",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "videos": {
+      "symbol": "videos",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "videos",
+          "files": 3
+        },
+        {
+          "module": "app.module.ts",
+          "files": 1
+        },
+        {
+          "module": "case-studies",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "reusable_blocks": {
+      "symbol": "reusableBlocks",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "reusable-blocks",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "case_studies": {
+      "symbol": "caseStudies",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "case-studies",
+          "files": 1
+        },
+        {
+          "module": "content",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "enquiry_drafts": {
+      "symbol": "enquiryDrafts",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "enquiry-drafts",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "chat_sessions": {
+      "symbol": "chatSessions",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "chat",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    },
+    "chat_messages": {
+      "symbol": "chatMessages",
+      "owner": null,
+      "referencedBy": [
+        {
+          "module": "chat",
+          "files": 1
+        }
+      ],
+      "tenantColumn": true
+    }
+  }
+}

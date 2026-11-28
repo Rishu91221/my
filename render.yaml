@@ -1,0 +1,68 @@
+# Render Blueprint: two Node web services. Database is Neon (external), storage is Cloudflare R2.
+# Secrets are marked sync: false, so you enter them in the Render dashboard and they are never committed.
+services:
+  - type: web
+    name: nova-api
+    runtime: node
+    rootDir: apps/api
+    plan: starter
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    healthCheckPath: /v1/health
+    envVars:
+      - key: NODE_VERSION
+        value: "20"
+      - key: DATABASE_URL          # Neon pooled connection string, sslmode=require
+        sync: false
+      - key: AES_SECRET_KEY        # 64 hex chars. Never change once leads exist.
+        sync: false
+      - key: JWT_SECRET            # 32+ chars. Signs admin session tokens.
+        sync: false
+      - key: ADMIN_SETUP_KEY       # 24+ chars. Needed once per admin for 2FA setup, then can be removed.
+        sync: false
+      - key: TURNSTILE_SECRET_KEY
+        sync: false
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
+      - key: TELEGRAM_CHAT_ID
+        sync: false
+      - key: WEB_ORIGIN            # e.g. https://www.novahorizon.com
+
+  - type: web
+    name: nova-web
+    runtime: node
+    rootDir: apps/web
+    plan: starter
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: NODE_VERSION
+        value: "20"
+      - key: API_INTERNAL_URL      # URL of nova-api, e.g. https://nova-api.onrender.com
+      - key: SITE_PUBLIC_HOST      # Hostname this site is served on, e.g. www.novahorizon.example. Required for CMS content.
+        sync: false
+        sync: false
+      - key: NEXT_PUBLIC_SITE_URL  # e.g. https://www.novahorizon.com
+        sync: false
+
+  - type: worker
+    name: nova-worker
+    runtime: node
+    rootDir: apps/api
+    plan: starter
+    buildCommand: npm ci && npm run build
+    startCommand: npm run start:worker
+    envVars:
+      - key: NODE_VERSION
+        value: "20"
+      - key: WORKER_ENABLED
+        value: "true"
+      - key: DATABASE_URL
+        sync: false
+      - key: AES_SECRET_KEY
+        sync: false
+      - key: JWT_SECRET
+        sync: false
+      - key: TURNSTILE_SECRET_KEY
+        sync: false

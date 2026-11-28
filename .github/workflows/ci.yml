@@ -1,0 +1,154 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  api:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: apps/api
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 26
+          cache: npm
+          cache-dependency-path: apps/api/package-lock.json
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm run build
+      - name: Pure-rule checks
+        run: |
+          node scripts/unit-pure.cjs
+          node scripts/unit-phase2.cjs
+          node scripts/unit-phase3.cjs
+          node scripts/unit-phase4.cjs
+          node scripts/unit-phase5.cjs
+          node scripts/unit-phase6.cjs
+          node scripts/unit-phase7.cjs
+          node scripts/unit-phase8.cjs
+          node scripts/unit-phase9.cjs
+          node scripts/unit-phase10.cjs
+          node scripts/unit-phase11.cjs
+          node scripts/unit-phase12.cjs
+          node scripts/unit-phase13.cjs
+          node scripts/unit-phase17.cjs
+      - name: Rules tests (node:test)
+        run: node --test test/*.test.cjs
+
+  api-e2e:
+    runs-on: ubuntu-latest
+    needs: api
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: postgres
+          POSTGRES_DB: nova
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd "pg_isready -U postgres"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    defaults:
+      run:
+        working-directory: apps/api
+    env:
+      DATABASE_URL: postgres://postgres:postgres@localhost:5432/nova
+      DATABASE_SSL: 'false'
+      AES_SECRET_KEY: '0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef'
+      JWT_SECRET: 'ci-jwt-secret-that-is-long-enough-for-tests'
+      ADMIN_SETUP_KEY: 'setup-key-for-testing-only-123'
+      TURNSTILE_SECRET_KEY: 'ci-turnstile-placeholder'
+      WEB_ORIGIN: 'http://localhost:3000'
+      NODE_ENV: test
+      PORT: '4000'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 26
+          cache: npm
+          cache-dependency-path: apps/api/package-lock.json
+      - run: npm ci
+      - name: Apply migrations to a fresh database
+        run: npm run db:migrate
+      - run: npm run build
+      - name: Start the API
+        run: |
+          node dist/main.js > api.log 2>&1 &
+          for i in $(seq 1 30); do
+            if curl -sf http://localhost:4000/v1/health > /dev/null; then echo "API up"; exit 0; fi
+            sleep 1
+          done
+          echo "API did not start"; cat api.log; exit 1
+      - name: End-to-end checks (CRM, sales, portal)
+        run: API_DIR=$PWD NODE_PATH=$PWD/node_modules node scripts/e2e-crm-sales-portal.cjs
+      - name: HTTP integration checks
+        env:
+          INTEGRATION_API_URL: http://localhost:4000/v1
+        run: node --test test/integration/*.test.cjs
+      - name: API log on failure
+        if: failure()
+        run: cat api.log || true
+
+  web:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: apps/web
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 26
+          cache: npm
+          cache-dependency-path: apps/web/package-lock.json
+      - run: npm ci
+      - run: npx tsc --noEmit
+      - run: npm run build
+      - name: Unit tests (Vitest)
+        run: npm test
+
+  web-unit:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: apps/web
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 26
+      - name: Gantt, calendar and form checks (Node 22 strips TypeScript types natively)
+        run: |
+          node --experimental-strip-types scripts/unit-gantt.ts
+          node --experimental-strip-types scripts/unit-calendar.ts
+          node --experimental-strip-types scripts/unit-forms.ts
+          node --experimental-strip-types scripts/unit-search.ts
+          node --experimental-strip-types scripts/unit-contrast.ts
+
+  web-e2e:
+    runs-on: ubuntu-latest
+    needs: web
+    defaults:
+      run:
+        working-directory: apps/web
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 26
+          cache: npm
+          cache-dependency-path: apps/web/package-lock.json
+      - run: npm ci
+      - run: npm run build
+      - run: npx playwright install --with-deps
+      - name: Browser checks (Playwright)
+        run: npm run test:e2e

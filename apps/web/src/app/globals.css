@@ -1,0 +1,434 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+/* ============================================================================
+ * OBSIDIAN & CHAMPAGNE, Design System v2.2 (Neon Cyber Ambience)
+ * ----------------------------------------------------------------------------
+ * Colours are space-separated RGB triplets so Tailwind opacity modifiers
+ * (e.g. bg-brand/40) work. Every token is mapped in tailwind.config.js.
+ *
+ * Theme resolution (first match wins):
+ *   1. [data-theme="light"]  forced light
+ *   2. [data-theme="dark"]   forced dark
+ *   3. OS prefers dark        dark, only when no explicit choice is stored
+ * ========================================================================== */
+
+/* ----------------------------------------------------------------------------
+ * 1. LIGHT (default)
+ * -------------------------------------------------------------------------- */
+:root {
+  color-scheme: light;
+
+  /* Surfaces */
+  --bg-base: 245 246 250;
+  --bg-surface: 238 240 246;
+  --bg-elevated: 255 255 255;
+  --bg-sunken: 235 237 243;
+  --bg-glass: rgba(255, 255, 255, 0.75);
+  --bg-glass-strong: rgba(255, 255, 255, 0.90);
+
+  /* Borders */
+  --border-subtle: 215 220 230;
+  --border-strong: 190 198 215;
+  --border-focus: 99 102 241;
+
+  /* Text */
+  --text-primary: 17 24 39;
+  --text-secondary: 75 85 99;
+  --text-muted: 95 102 117;
+  --text-inverse: 255 255 255;
+  --text-on-brand: 255 255 255;
+  --text-link: 79 70 229;
+
+  /* Brand and status */
+  --brand-primary: 79 70 229;
+  --brand-accent: 14 116 144;
+  --brand-success: 4 120 87;
+  --brand-warning: 146 64 14;
+  --brand-danger: 185 28 28;
+  --brand-info: 29 78 216;
+  --brand-accent-fill: 14 116 144;
+  --brand-success-fill: 4 120 87;
+  --brand-warning-fill: 146 64 14;
+  --brand-danger-fill: 185 28 28;
+  --brand-info-fill: 29 78 216;
+
+  /* Gradients */
+  --gradient-brand: linear-gradient(120deg, #4f46e5 0%, #7c3aed 55%, #0e7490 100%);
+  --gradient-soft: linear-gradient(135deg, rgba(99, 102, 241, 0.12), rgba(6, 182, 212, 0.06));
+  --gradient-mesh:
+    radial-gradient(900px 520px at 10% -12%, rgba(99, 102, 241, 0.16), transparent 60%),
+    radial-gradient(760px 520px at 100% 0%, rgba(6, 182, 212, 0.12), transparent 60%),
+    radial-gradient(700px 600px at 50% 115%, rgba(139, 92, 246, 0.10), transparent 60%);
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px rgba(30, 40, 60, 0.06);
+  --shadow-md: 0 12px 30px -12px rgba(30, 40, 60, 0.16);
+  --shadow-lg: 0 28px 60px -24px rgba(30, 40, 60, 0.22);
+  --shadow-xl: 0 44px 90px -30px rgba(30, 40, 60, 0.32);
+  --shadow-glow: 0 16px 48px -14px rgba(99, 102, 241, 0.45);
+  --shadow-inset: inset 0 1px 2px rgba(30, 40, 60, 0.06);
+
+  /* Motion */
+  --ease-standard: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --duration-fast: 140ms;
+  --duration-base: 240ms;
+  --duration-slow: 420ms;
+
+  /* Radii */
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+}
+
+/* ----------------------------------------------------------------------------
+ * 2. DARK (explicit choice)
+ * -------------------------------------------------------------------------- */
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --bg-base: 8 11 20;
+  --bg-surface: 14 18 32;
+  --bg-elevated: 20 26 45;
+  --bg-sunken: 5 7 14;
+  --bg-glass: rgba(14, 18, 32, 0.75);
+  --bg-glass-strong: rgba(14, 18, 32, 0.90);
+
+  --border-subtle: 38 48 75;
+  --border-strong: 55 68 100;
+  --border-focus: 129 140 248;
+
+  --text-primary: 241 245 249;
+  --text-secondary: 184 194 210;
+  --text-muted: 126 137 160;
+  --text-inverse: 8 11 20;
+  --text-on-brand: 255 255 255;
+  --text-link: 129 140 248;
+
+  --brand-primary: 124 58 237;
+  --brand-accent: 34 211 238;
+  --brand-success: 52 211 153;
+  --brand-warning: 251 191 36;
+  --brand-danger: 248 113 113;
+  --brand-info: 96 165 250;
+  --brand-accent-fill: 14 116 144;
+  --brand-success-fill: 4 120 87;
+  --brand-warning-fill: 146 64 14;
+  --brand-danger-fill: 185 28 28;
+  --brand-info-fill: 29 78 216;
+
+  --gradient-brand: linear-gradient(120deg, #7c3aed 0%, #4f46e5 50%, #0e7490 100%);
+  --gradient-soft: linear-gradient(135deg, rgba(139, 92, 246, 0.16), rgba(34, 211, 238, 0.08));
+  --gradient-mesh:
+    radial-gradient(900px 520px at 10% -12%, rgba(139, 92, 246, 0.18), transparent 60%),
+    radial-gradient(760px 520px at 100% 0%, rgba(34, 211, 238, 0.12), transparent 60%),
+    radial-gradient(700px 600px at 50% 115%, rgba(99, 102, 241, 0.10), transparent 60%);
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.6);
+  --shadow-md: 0 12px 30px -12px rgba(0, 0, 0, 0.8);
+  --shadow-lg: 0 28px 60px -24px rgba(0, 0, 0, 0.9);
+  --shadow-xl: 0 44px 90px -30px rgba(0, 0, 0, 0.95);
+  --shadow-glow: 0 16px 52px -14px rgba(139, 92, 246, 0.50);
+  --shadow-inset: inset 0 1px 2px rgba(0, 0, 0, 0.7);
+}
+
+/* ----------------------------------------------------------------------------
+ * 3. DARK (OS preference, only when no choice is set on <html>)
+ *    Kept in step with block 2 by hand: change both together.
+ * -------------------------------------------------------------------------- */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]):not([data-theme="dark"]) {
+    color-scheme: dark;
+
+    --bg-base: 8 11 20;
+    --bg-surface: 14 18 32;
+    --bg-elevated: 20 26 45;
+    --bg-sunken: 5 7 14;
+    --bg-glass: rgba(14, 18, 32, 0.75);
+    --bg-glass-strong: rgba(14, 18, 32, 0.90);
+
+    --border-subtle: 38 48 75;
+    --border-strong: 55 68 100;
+    --border-focus: 129 140 248;
+
+    --text-primary: 241 245 249;
+    --text-secondary: 184 194 210;
+    --text-muted: 126 137 160;
+    --text-inverse: 8 11 20;
+    --text-on-brand: 255 255 255;
+    --text-link: 129 140 248;
+
+    --brand-primary: 124 58 237;
+    --brand-accent: 34 211 238;
+    --brand-success: 52 211 153;
+    --brand-warning: 251 191 36;
+    --brand-danger: 248 113 113;
+    --brand-info: 96 165 250;
+    --brand-accent-fill: 14 116 144;
+    --brand-success-fill: 4 120 87;
+    --brand-warning-fill: 146 64 14;
+    --brand-danger-fill: 185 28 28;
+    --brand-info-fill: 29 78 216;
+
+    --gradient-brand: linear-gradient(120deg, #7c3aed 0%, #4f46e5 50%, #0e7490 100%);
+    --gradient-soft: linear-gradient(135deg, rgba(139, 92, 246, 0.16), rgba(34, 211, 238, 0.08));
+    --gradient-mesh:
+      radial-gradient(900px 520px at 10% -12%, rgba(139, 92, 246, 0.18), transparent 60%),
+      radial-gradient(760px 520px at 100% 0%, rgba(34, 211, 238, 0.12), transparent 60%),
+      radial-gradient(700px 600px at 50% 115%, rgba(99, 102, 241, 0.10), transparent 60%);
+
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.6);
+    --shadow-md: 0 12px 30px -12px rgba(0, 0, 0, 0.8);
+    --shadow-lg: 0 28px 60px -24px rgba(0, 0, 0, 0.9);
+    --shadow-xl: 0 44px 90px -30px rgba(0, 0, 0, 0.95);
+    --shadow-glow: 0 16px 52px -14px rgba(139, 92, 246, 0.50);
+    --shadow-inset: inset 0 1px 2px rgba(0, 0, 0, 0.7);
+  }
+}
+
+/* ----------------------------------------------------------------------------
+ * 4. BASE
+ * -------------------------------------------------------------------------- */
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    font-feature-settings: 'cv11', 'ss01';
+    scroll-behavior: smooth;
+    scrollbar-gutter: stable;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    background-color: rgb(var(--bg-base));
+    color: rgb(var(--text-primary));
+    min-height: 100dvh;
+    line-height: 1.6;
+    text-wrap: pretty;
+  }
+
+  h1, h2, h3 {
+    font-family: theme('fontFamily.display');
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+
+  :target {
+    scroll-margin-top: 6rem;
+  }
+
+  /* Only plain, unstyled links take the link colour. Styled links keep their classes. */
+  a:where(:not([class])) {
+    color: rgb(var(--text-link));
+    text-underline-offset: 0.2em;
+    text-decoration-thickness: max(1px, 0.08em);
+  }
+
+  ::selection {
+    background: rgb(var(--brand-primary) / 0.28);
+    color: rgb(var(--text-primary));
+  }
+
+  :focus-visible {
+    outline: 2px solid rgb(var(--border-focus));
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+
+  @media (prefers-reduced-transparency: reduce) {
+    :root {
+      --bg-glass: rgb(var(--bg-elevated));
+      --bg-glass-strong: rgb(var(--bg-elevated));
+    }
+  }
+}
+
+/* ----------------------------------------------------------------------------
+ * 5. COMPONENTS
+ * -------------------------------------------------------------------------- */
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-[var(--site-container,80rem)] px-5 md:px-8;
+    padding-left: max(1.25rem, env(safe-area-inset-left));
+    padding-right: max(1.25rem, env(safe-area-inset-right));
+  }
+  @media (min-width: 768px) {
+    .container-page {
+      padding-left: max(2rem, env(safe-area-inset-left));
+      padding-right: max(2rem, env(safe-area-inset-right));
+    }
+  }
+
+  /* Hairline grid that fades from the centre. */
+  .bg-grid-fade {
+    background-image:
+      linear-gradient(rgb(var(--border-subtle) / 0.55) 1px, transparent 1px),
+      linear-gradient(90deg, rgb(var(--border-subtle) / 0.55) 1px, transparent 1px);
+    background-size: 56px 56px;
+    mask-image: radial-gradient(ellipse at center, black 25%, transparent 72%);
+    -webkit-mask-image: radial-gradient(ellipse at center, black 25%, transparent 72%);
+  }
+
+  /* Soft, slowly moving light behind hero sections. Place inside a relative parent. */
+  .aurora {
+    position: absolute;
+    inset: -20% -10% auto;
+    height: 720px;
+    background:
+      radial-gradient(40% 55% at 30% 40%, rgb(var(--brand-primary) / 0.22), transparent 70%),
+      radial-gradient(35% 50% at 70% 30%, rgb(var(--brand-accent) / 0.14), transparent 70%);
+    filter: blur(40px);
+    animation: drift 18s ease-in-out infinite;
+    pointer-events: none;
+    will-change: transform;
+    contain: layout paint;
+  }
+
+  /* Fine film grain over a surface. The overlay scrolls with the element, which is
+     cheap on phones; the old fixed attachment was not. */
+  .grain {
+    position: relative;
+  }
+  .grain::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.05;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+    mix-blend-mode: overlay;
+    z-index: 0;
+  }
+
+  .text-gradient {
+    @apply bg-brand-gradient bg-clip-text text-transparent;
+    -webkit-text-fill-color: transparent;
+    padding-bottom: 0.05em;
+  }
+
+  .hairline-top {
+    background-image: linear-gradient(90deg, transparent, rgb(var(--brand-primary) / 0.6), transparent);
+    background-size: 100% 1px;
+    background-repeat: no-repeat;
+    background-position: top;
+  }
+
+  .glass {
+    background: var(--bg-glass);
+    -webkit-backdrop-filter: saturate(180%) blur(18px);
+    backdrop-filter: saturate(180%) blur(18px);
+  }
+  @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+    .glass {
+      background: rgb(var(--bg-elevated));
+    }
+  }
+
+  .glass-strong {
+    background: var(--bg-glass-strong);
+    -webkit-backdrop-filter: saturate(200%) blur(24px);
+    backdrop-filter: saturate(200%) blur(24px);
+  }
+
+  /* Scroll reveal. Added by JavaScript only for elements below the fold. */
+  .reveal-pending {
+    opacity: 0;
+    transform: translate3d(0, 28px, 0);
+    will-change: opacity, transform;
+  }
+
+  .reveal-ready {
+    transition:
+      opacity var(--duration-slow) var(--ease-standard),
+      transform var(--duration-slow) var(--ease-standard);
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+    will-change: auto;
+  }
+}
+
+/* ----------------------------------------------------------------------------
+ * 6. KEYFRAMES
+ * -------------------------------------------------------------------------- */
+@keyframes drift {
+  0%   { transform: translate3d(0, 0, 0) scale(1); }
+  33%  { transform: translate3d(2%, -3%, 0) scale(1.04); }
+  66%  { transform: translate3d(-2%, 2%, 0) scale(0.98); }
+  100% { transform: translate3d(0, 0, 0) scale(1); }
+}
+
+/* ----------------------------------------------------------------------------
+ * 7. REDUCED MOTION
+ * -------------------------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  *:not(.animate-spin),
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .aurora {
+    animation: none !important;
+  }
+  .reveal-pending {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+/* ----------------------------------------------------------------------------
+ * 8. FORCED COLORS (Windows high contrast)
+ * -------------------------------------------------------------------------- */
+@media (forced-colors: active) {
+  .glass,
+  .glass-strong {
+    background: Canvas;
+    border: 1px solid CanvasText;
+  }
+  .text-gradient {
+    -webkit-text-fill-color: CanvasText;
+    color: CanvasText;
+  }
+  :focus-visible {
+    outline: 2px solid Highlight;
+  }
+}
+
+/* ----------------------------------------------------------------------------
+ * 9. PRINT
+ * -------------------------------------------------------------------------- */
+@media print {
+  :root {
+    --bg-base: 255 255 255;
+    --bg-surface: 255 255 255;
+    --bg-elevated: 255 255 255;
+    --text-primary: 0 0 0;
+    --text-secondary: 40 40 40;
+    --text-muted: 80 80 80;
+  }
+  .aurora,
+  .grain::after,
+  .bg-grid-fade {
+    display: none !important;
+  }
+  /* Print URLs only for plain content links, not buttons or navigation. */
+  main a:where(:not([class]))[href^="http"]::after {
+    content: " (" attr(href) ")";
+    font-size: 0.8em;
+    color: rgb(var(--text-muted));
+  }
+}
